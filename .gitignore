@@ -1,0 +1,27 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# SQLite database
+database.db
+
+# Environment / virtualenv
+env/
+venv/
+*.env
+
+# Mac / Linux / Windows system files
+.DS_Store
+Thumbs.db
+
+# Flask instance folder
+instance/
+
+# Logs
+*.log
+
+# VS Code / IDEs
+.vscode/
+.idea/
